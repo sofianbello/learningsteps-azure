@@ -41,7 +41,7 @@ az network nsg rule create \
   --direction Inbound \
   --access Allow \
   --protocol Tcp \
-  --source-address-prefixes "ADMIN_IP/32" \
+  --source-address-prefixes "$ADMIN_IP/32" \
   --destination-port-ranges 22
 
 az network nsg rule create \
